@@ -1,0 +1,45 @@
+Hollow Knight — Türkçe Yama + Native DualSense Mod (v1.0)
+Hazırlayan: Eyüpegr
+Uyumlu Sürümler: Steam & GOG (v1.5.78.11833)
+
+================================================================
+ÖZELLİKLER
+================================================================
+1. Türkçe Yama (v1.5.78.11833)
+   - Oyun metinleri ve menüler Türkçe olarak kurulur (otomatik yedek alınır).
+   - Not: Bu paylaşım paketine özel ana menü müziği dahil EDİLMEMİŞTİR;
+     oyunun kendi orijinal ana menü müziği çalar.
+
+2. Native PS5 DualSense Desteği (USB + Bluetooth)
+   - DS4Windows veya Steam Input olmadan doğrudan Windows HID üzerinden çalışır.
+   - Yukarı-sola kayma ve çift giriş sorununu otomatik engeller.
+   - PlayStation tuş simgeleri: X, O, Kare, Üçgen, L1, R1, L2, R2, Options, Touchpad.
+   - Titreşim (Rumble): Oyun içi titreşim ayarına uyar.
+   - Adaptive Triggers (L2 & R2):
+       * R2 (Dash / Shade Cloak): Hazırken mekanik tıklama direnci,
+         bekleme süresindeyken serbest.
+       * L2 (Super Dash / Crystal Heart): Şarj öncesi yay direnci,
+         şarj ve uçuş sırasında titreşimli kristal tepkisi.
+   - Dinamik Lightbar: Soul miktarına göre beyaz-mavi, 1 canda kırmızı,
+     Shade Dash'te mor, Super Dash'te kristal pembe.
+
+3. Kontrolcü Kayma Düzeltmesi
+   - Windows Kayıt Defteri üzerinden NativeInput değerini 0 yapar.
+
+================================================================
+KURULUM
+================================================================
+1. Hollow Knight ve DS4Windows açıksa kapatın.
+2. HollowKnight_TR_DualSense_Kurulum.exe dosyasını çalıştırın.
+3. Kurulum aracı Steam / GOG oyun klasörünü otomatik algılar.
+   Bulamazsa "Gözat..." ile Hollow Knight klasörünü seçin.
+4. "Kur / Güncelle" butonuna tıklayın ve tamamlanmasını bekleyin.
+5. DualSense kolunuzu USB veya Bluetooth ile bağlayıp oyunu açın.
+
+================================================================
+KALDIRMA (ORİJİNALE DÖNME)
+================================================================
+1. Oyunu kapatın.
+2. HollowKnight_TR_DualSense_Kurulum.exe dosyasını açın.
+3. "Kaldır (Orijinale Dön)" butonuna tıklayın.
+   Otomatik alınan .bak yedekleri geri yüklenir ve mod dosyaları silinir.
